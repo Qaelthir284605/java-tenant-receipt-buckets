@@ -1,0 +1,19 @@
+# java-tenant-receipt-buckets
+
+> Spring-style Java checkout flow with one storage bucket per tenant.
+
+## What this repository proves
+
+User outcome: A compact checkout-to-receipt handoff that isolates each tenant in its own bucket.
+Use case: tenant-receipts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.bucket.create`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put, storage.object.list
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/CheckoutServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
